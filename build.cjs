@@ -71,4 +71,21 @@ const lab = read("lab.html")
   .replace(/\{\{(\w+)\}\}/g, (_, k) => files[k])
   .replace("</body>", "<!--\n" + licenses.replaceAll("--", "- -") + "\n--></body>");
 fs.writeFileSync("../docs/build/index.html", lab);
+const memoryFiles = {
+  ...files,
+  memorycss: read("memory.css"),
+  book: read("memory-data.js"),
+  match: read("matches.js"),
+  handoff: read("handoff.js"),
+  servicecss: read("handoff.css"),
+  memlogic: read("memory.js"),
+};
+const memory = read("memory.html")
+  .replace(/\{\{(\w+)\}\}/g, (_, k) => {
+    if (!(k in memoryFiles)) throw Error("Missing asset " + k);
+    return memoryFiles[k];
+  })
+  .replace("</body>", "<!--\n" + licenses.replaceAll("--", "- -") + "\n--></body>");
+fs.mkdirSync("../docs/memory", { recursive: true });
+fs.writeFileSync("../docs/memory/index.html", memory);
 fs.writeFileSync("../docs/.nojekyll", "");
