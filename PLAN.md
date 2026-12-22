@@ -4,6 +4,15 @@ The question for the first release is simple. Can another person replay the mome
 
 [Try the timing experiment](https://kettlerunner.github.io/nebi-garage/build/) · [Review the starts](https://kettlerunner.github.io/nebi-garage/) · [Give feedback](https://github.com/kettlerunner/nebi-garage/issues/1)
 
+## Before buying hardware
+
+[Check the connection](https://kettlerunner.github.io/nebi-garage/connection/) · [Shop request, hardware tradeoffs and offline verification](CONNECTION.md)
+
+1. Obtain one supported-parameter list per controller. Check the standard engine fields first. Log the adapter, firmware, module and time of capture outside this public project.
+2. Verify individual pressure values separately from tire warning status. Require a refresh and four known positions before making a wheel chart. If the shop can read them but the Pi cannot, leave that feature unavailable.
+3. Record startup timing before counting on a cold start replay. Test enhanced access to transmission temperature and engine oil pressure independently. Require a separate source for steering pressure and service records.
+4. Keep the public history simulated. Use the private recorder only for verified fields with units and sample ages. Keep the workshop’s missing-data behavior for unsupported, late and stale inputs.
+
 ## In the first build
 
 Ten simulated starts. Three driver markers. Two signals. A late connection leaves a visible hole in the record. A mechanic can replay each start, compare it with the median of seven unflagged starts and inspect the samples. The driver spoke at a known time. We do not know when the symptom began.

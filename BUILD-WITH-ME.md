@@ -2,6 +2,10 @@
 
 This is a self-paced build you can also run together on a shared screen. It takes about five minutes to try, or 20 minutes to change the code. Use only the invented starts included here.
 
+## Before buying a reader
+
+[Compare three simulated replies](https://kettlerunner.github.io/nebi-garage/connection/). Choose Tires in the systems menu and switch between the two gateway examples. Which field makes it worth testing a tire chart? Then switch to standard OBD and try Engine. Which path lists calculated load? Check your answers in the [field guide](CONNECTION.md).
+
 ## Try it without tools
 
 1. [Open the experiment](https://kettlerunner.github.io/nebi-garage/build/). The driver speaks eight seconds after startup. The recorder takes three seconds to connect. How much history is there before the driver speaks?

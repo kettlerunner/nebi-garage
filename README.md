@@ -2,9 +2,15 @@
 
 **Build this with me.** What would you ask your van if it could remember the last ten times you started it?
 
-[Try the first experiment](https://kettlerunner.github.io/nebi-garage/build/) · [Open the mechanic view](https://kettlerunner.github.io/nebi-garage/) · [Join the conversation](https://github.com/kettlerunner/nebi-garage/issues/1) · [Project plan](PLAN.md)
+[Compare the connections](https://kettlerunner.github.io/nebi-garage/connection/) · [Try the first experiment](https://kettlerunner.github.io/nebi-garage/build/) · [Open the mechanic view](https://kettlerunner.github.io/nebi-garage/) · [Join the conversation](https://github.com/kettlerunner/nebi-garage/issues/1) · [Project plan](PLAN.md)
 
 I have a Raspberry Pi running a navigation system in my Roadtrek. The van is Nebi. The voice I talk to is Max. When I tell Max, “It just did it again,” I'd like my mechanic to have a little more to work with than my memory of a noise three states ago.
+
+## [What can a ProMaster actually tell us?](https://kettlerunner.github.io/nebi-garage/connection/)
+
+Four tire sensors. Can the Pi get four pressures? Compare standard OBD with an Advantech gateway, then flip a single field in the simulated replies. See which readings could support startup replay, a climb comparison or tire history. No vehicle has been scanned for this guide. The [shop checklist and offline decoder](CONNECTION.md) explain how to find out privately before buying hardware.
+
+## Replay a cold start
 
 The first build runs in a browser. No van, account, AI subscription or hardware required. Change when the recorder connects. See what a mechanic could actually review. Then try to break it.
 
@@ -26,11 +32,11 @@ The two trial buttons save only a pair of choices in this browser when storage i
 - **Builders** can edit one synthetic example, run the checks and open a pull request. The [source map and release steps](CONTRIBUTING.md) explain how.
 - **Riverbank** is the proposed communications and diagnostics workstream. **The Lumber Outlet Group (LOG)** is the field and community side. **Nebi Co-Pilot** is where private recordings and the owner’s decisions would live.
 
-Everything here uses invented data. Ask Nebi shows four preset questions with local answers. The draft stays in the browser until you explicitly copy it. There is no connection to a vehicle, email, microphone, private account, real driver history or diagnostic service. The graphs cannot diagnose a fault. Actual vehicle support, access control and prediction remain future work.
+The workshop readings are invented. The connection guide uses documented field definitions with invented support examples. Ask Nebi shows four preset questions with local answers. The draft stays in the browser until you explicitly copy it. There is no connection to a vehicle, email, microphone, private account, real driver history or diagnostic service. The graphs cannot diagnose a fault. Actual vehicle support, access control and prediction remain future work.
 
 ## Run locally
 
-Open `docs/index.html`, `docs/build/index.html` or `docs/memory/index.html` directly in a modern browser. For an edit, use Node.js 22 or 24. No npm install is needed.
+Open `docs/connection/index.html`, `docs/index.html`, `docs/build/index.html` or `docs/memory/index.html` directly in a modern browser. For an edit, use Node.js 22 or 24. No npm install is needed.
 
 ```sh
 node build.cjs
