@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091d19">
+<title>Give your van a memory | Nebi Garage</title>
+<meta name="description" content="Ask Max which tire needed air three times since the oil change. Follow 24 weeks of simulated tire, pump, engine and service records.">
+<meta property="og:title" content="What would you ask your van if it could remember?">
+<meta property="og:description" content="Explore 24 weeks of simulated history. Four tires, a steering pump, one familiar hill and two oil changes. Build this with me.">
+<meta property="og:image" content="https://kettlerunner.github.io/nebi-garage/memory/van-history.png">
+<meta property="og:url" content="https://kettlerunner.github.io/nebi-garage/memory/">
+<meta property="og:type" content="website">
+<style>
+@font-face{font-family:Barlow;font-weight:500;src:url(data:font/woff2;base64,{{medium}})}
+@font-face{font-family:Barlow;font-weight:700;src:url(data:font/woff2;base64,{{bold}})}
+@font-face{font-family:Plex;src:url(data:font/woff2;base64,{{mono}})}
+{{memorycss}}
+{{servicecss}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="tire" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><path d="m7 9 5 3 5-3m-5 3v6"/></symbol>
+<symbol id="gauge" viewBox="0 0 24 24"><path d="M4 19a10 10 0 1 1 16 0H4ZM12 5v2m-7 3 2 1m12-1-2 1M12 14l4-6"/><circle cx="12" cy="14" r="1.5"/></symbol>
+<symbol id="motor" viewBox="0 0 24 24"><path d="M2 9v8m0-4h3V8h3l2-3h6l2 3v3h2l2-2v10l-2-2h-2v3h-7l-3-3H5v-4m5-11h6m-3 0v3"/></symbol>
+<symbol id="drop" viewBox="0 0 24 24"><path d="M12 2C10 6 5 11 5 15a7 7 0 0 0 14 0c0-4-5-9-7-13Zm-3 13q0 3 3 3"/></symbol>
+<symbol id="max" viewBox="0 0 24 24"><path stroke-width="2.5" d="M2 10v4m5-8v12m5-16v20m5-16v12m5-8v4"/></symbol>
+<symbol id="file" viewBox="0 0 24 24"><path d="M3 16v5h18v-5M12 2v14m-5-5 5 5 5-5"/></symbol>
+</defs></svg>
+<main>
+<header><a class="brand" href="../index.html"><i>N</i> NEBI <span>/</span> GARAGE</a><span class="sub">Vehicle history</span><small>Simulated data</small><a class="build" href="../build/index.html">Build with me ↗</a></header>
+<section class="hero">{{topo}}
+<div class="intro"><div class="eyebrow">Roadtrek Zion SRT &nbsp; / &nbsp; Ram ProMaster</div><h1>Give your van<br>a <em>memory.</em></h1>
+<div class="stats"><b>24 weeks</b><span></span><b id="total"></b><span></span>One van</div></div><div class="van">{{van}}</div></section>
+<noscript>This local simulation needs JavaScript to show the readings.</noscript>
+<div id="work">
+<section class="traces">
+<div class="traceHead"><h2>One timeline</h2><div class="travel"><button id="prev" aria-label="Previous week">‹</button><output id="when" for="seek"></output><button id="next" aria-label="Next week">›</button></div><span class="printOnly">Jul 1 to Dec 16 &nbsp; • &nbsp; 2026</span></div>
+<div id="lines"></div>
+<div class="axis"><span class="guide">Explore by week</span><div class="track"><div id="dates"></div><input type="range" id="seek" min="0" max="24" value="24" aria-label="Week to inspect"></div></div>
+<div class="hint" id="hint"></div>
+</section>
+<aside>
+<div class="askhead"><svg class="ic"><use href="#max"/></svg><h2>Ask Max</h2><small>From the log</small></div>
+<div id="questions" role="group" aria-label="Choose a question about these 24 weeks"></div>
+<div id="response" aria-live="polite"></div>
+<div id="jumps"></div>
+<button class="inspect" id="show">See the records <span>↓</span></button>
+<button id="align">Find the right shop &amp; resources ↘</button>
+</aside>
+</div>
+<div class="printOnly end"><b>Build this with me</b> kettlerunner.github.io/nebi-garage/memory/</div>
+<section id="services">
+<div class="serviceHead"><div><div class="eyebrow">Trip planning &nbsp; / &nbsp; Simulated shops</div>
+<h2 id="matchtitle" tabindex="-1">Who can fit us in?</h2></div>
+<div class="controls"><label>Service<select id="job"><option>Tires</option><option>Steering pump</option><option>Engine</option><option>Oil &amp; filter</option></select></label>
+<label>Leaving<select id="leave"><option value="1">Tomorrow</option><option value="3" selected>In 3 days</option><option value="7">In 7 days</option></select></label></div></div>
+<div class="routePlan"><div class="routeLeft">
+<div id="choice" aria-live="polite"></div>
+<div id="options"></div>
+<p class="fine">Fictional openings and detours. A match needs the right service, space for the van and a slot before departure. The shortest qualifying detour wins.</p>
+</div>
+<div class="resource"><div class="eyebrow">Next steps</div><h3 id="jobtitle"></h3><p id="need"></p>
+<a id="guide" target="_blank" rel="noreferrer noopener"></a>
+<button id="preview" aria-haspopup="dialog">Prepare shop email <span>↗</span></button>
+<button id="warranty" aria-haspopup="dialog">Prepare warranty request <span>↗</span></button>
+<button id="cal" title="Download a sample reminder for today" aria-label="Download a sample reminder for today"><svg class="ic"><use href="#file"/></svg> Today’s reminder (.ics)</button>
+<p class="fine">No live shop access. No message sent or appointment booked.</p>
+</div></div>
+</section>
+<dialog aria-labelledby="letterTitle" id="letter">
+<div class="letterhead"><h2 id="letterTitle">Shop email preview</h2><button id="close" aria-label="Close email preview">×</button></div>
+<p>Simulated draft only. No address or automatic delivery.</p>
+<section id="coverage" hidden>
+<div class="sequence" aria-label="Warranty workflow preview"><span>Draft</span><span>Received?</span><span>Claim ID?</span><span>Approved?</span></div>
+<p>Only the draft exists. A receipt or claim number alone would leave approval unconfirmed.</p>
+<label><input type="checkbox" id="receipts"><span>Include fictional oil service dates and mileage</span></label>
+</section>
+<label><input type="checkbox" id="include"><span id="permit"></span></label>
+<pre id="drafttext"></pre>
+<button id="letterfile" title="Download this preview as text"><svg class="ic"><use href="#file"/></svg> Download this draft</button>
+</dialog>
+<section id="notebook">
+<div class="bookhead"><div><div class="eyebrow">Vehicle knowledge base</div><h2 id="recordtitle" tabindex="-1">Inside the log</h2></div>
+<button id="save" aria-label="Download simulated history as JSON" title="Download simulated history as JSON"><svg class="ic"><use href="#file"/></svg> Download sample</button></div>
+<div class="detail">
+<div id="reading" aria-live="polite"></div>
+<div class="trial"><h3>Give Max a new fact</h3>
+<p>Add a fictional Dec 16 entry. See how the answer changes. Earlier readings stay intact.</p>
+<div class="actions"><button id="air">+ Air in right rear</button><button id="oil">+ Oil &amp; filter</button><button id="reset">Undo trial entries</button></div>
+<p id="storage" role="status"></p></div></div>
+<section class="ahead"><div><div class="eyebrow">Look ahead &nbsp; / &nbsp; What if?</div><h3>Will my next trip take me past the mileage I drove between oil changes?</h3>
+<label for="trip">Next trip <output id="distance" for="trip"></output></label>
+<input type="range" min="0" max="4500" step="10" value="650" id="trip" aria-label="Next trip distance in miles"></div>
+<div><h3 id="milestone" aria-live="polite"></h3><div class="bar"><span id="done"></span><span id="planned"></span><i id="prior"></i></div>
+<div class="labels"><b id="doneLabel"></b><b id="newLabel"></b></div>
+<p id="estimate"></p><p class="fine">The line marks your previous interval. It gives no oil life or maintenance recommendation.</p></div></section>
+<details id="ledger"><summary>Browse all 25 weekly records</summary><p>Open a week to see the readings together. A blank dash means no measurement. These numbers are fictional and give no vehicle specifications or driving clearance.</p>
+<div id="filters" role="group" aria-label="Filter records"></div><div id="rows"></div></details>
+</section>
+<footer><p>Simulated data only. No vehicle connection. Actual signal support needs testing.</p><nav><a href="../index.html">Cold start replay</a><a href="../build/index.html">Build with me</a><a href="https://github.com/kettlerunner/nebi-garage">GitHub ↗</a></nav></footer>
+</main>
+<script>
+{{book}}
+{{match}}
+{{handoff}}
+{{memlogic}}
+</script></body></html>

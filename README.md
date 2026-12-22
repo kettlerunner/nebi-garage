@@ -10,6 +10,16 @@ The first build runs in a browser. No van, account, AI subscription or hardware 
 
 <a href="https://kettlerunner.github.io/nebi-garage/"><img src="docs/nebi-garage.png" width="465" alt="Simulated cold-start comparison. The driver spoke at eight seconds, when engine speed was 660 rpm against a median of 1,020. No steering pressure reading or diagnosis."></a>
 
+## [Give your van a memory](https://kettlerunner.github.io/nebi-garage/memory/)
+
+Which tire did I put air in three times since the last oil change? Was the engine working harder on the same hill? See how Max answers from 24 weeks of invented records. Select a date to see all four tires, a separate shop gauge test when available, engine readings and the service history. Try a new service entry and change the length of the next trip. The answers and the mileage comparison change together.
+
+<a href="https://kettlerunner.github.io/nebi-garage/memory/"><img src="docs/memory/van-history.png" width="465" alt="Simulated history. Right rear air added three times after the September oil change, with separate test points for pump pressure, engine load and service history."></a>
+
+Choose a service and a departure window. See which fictional shop has room for the van, the right capabilities and enough time. Open a relevant public guide or preview a shop email, warranty inquiry or calendar reminder. A checkbox adds a specific set of invented readings to the draft. Changing the recipient starts a fresh preview. No real availability, coverage check, booking or submission occurs.
+
+The two trial buttons save only a pair of choices in this browser when storage is available. Undo removes them. Download sample exports the invented history, including those choices. The [build plan](PLAN.md#vehicle-memory-workshop) explains how to check the result.
+
 ## Where to start
 
 - **Owners and mechanics** can [take the five-minute workshop](BUILD-WITH-ME.md) or tell us which clue would make a mechanic's visit more productive.
@@ -20,7 +30,7 @@ Everything here uses invented data. Ask Nebi shows four preset questions with lo
 
 ## Run locally
 
-Open `docs/index.html` or `docs/build/index.html` directly in a modern browser. For an edit, use Node.js 22 or 24. No npm install is needed.
+Open `docs/index.html`, `docs/build/index.html` or `docs/memory/index.html` directly in a modern browser. For an edit, use Node.js 22 or 24. No npm install is needed.
 
 ```sh
 node build.cjs
