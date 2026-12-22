@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build this with me | Nebi Garage</title>
+<meta name="description" content="Give a van a memory. In our first build, see what happens when the van starts before the Bluetooth recorder does. No hardware needed.">
+<meta property="og:title" content="Build this with me | Nebi Garage">
+<meta property="og:description" content="Would your mechanic want to ask your van a question? Try the first experiment in your browser.">
+<meta property="og:image" content="https://kettlerunner.github.io/nebi-garage/nebi-garage.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a261f">
+<style>
+@font-face{font-family:Barlow;font-weight:500;src:url(data:font/woff2;base64,{{medium}})}
+@font-face{font-family:Barlow;font-weight:700;src:url(data:font/woff2;base64,{{bold}})}
+@font-face{font-family:Plex;src:url(data:font/woff2;base64,{{mono}})}
+{{labcss}}
+
+</style>
+<body>
+<main>
+<header><div class="logo"><i aria-hidden="true">N</i> NEBI GARAGE</div><nav><a href="../index.html">Mechanic view</a><a href="https://github.com/kettlerunner/nebi-garage">GitHub ↗</a></nav></header>
+<section class="hero">{{topo}}<div><div class="eyebrow">Build 01 &nbsp; / &nbsp; No hardware needed</div>
+<h1>Build this<br>with me.</h1>
+<p>My van’s name is Nebi. I want to say “Max, it just did it again” and have something useful to show my mechanic. Let’s see what the van might miss.</p>
+<a href="../index.html" class="main">Try the mechanic view &nbsp; →</a></div><div class="van">{{van}}</div></section>
+<section class="box"><div class="line"><h2>Did we catch it?</h2><span class="eyebrow">Simulated data</span></div>
+<p>The engine starts at zero. The driver speaks eight seconds later. Move the recorder’s connection time past the voice marker and watch what disappears.</p>
+<div class="sliderline"><div><label for="delay">Recorder connects <output id="ds" for="delay"></output></label><input id="delay" type="range" value="3" min="0" max="16" step=".5"></div>
+<div><label for="flag">Driver speaks <output id="fs" for="flag"></output></label><input id="flag" type="range" value="8" min="2" max="20" step=".5"></div></div>
+<div class="timeline" id="timeline"><div class="gap"></div><svg class="signal" aria-label="Available simulated engine speed readings" role="img" viewBox="0 0 600 130" preserveAspectRatio="none"><path stroke="#d5f387" fill="none" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round" id="trace"/></svg><div class="mark"></div><div class="flag" id="spoken"></div></div>
+<div class="ticks"><span>0s</span><span>4s</span><span>8s</span><span>12s</span><span>16s</span><span>20s</span><span>24s</span></div>
+<div class="legend"><span>Engine speed</span><span>Missing readings</span></div>
+<div class="result" aria-live="polite"><b id="result"></b><span id="desc"></span></div>
+<button id="late">Try a late connection</button><button id="early">Start recording at zero</button><button id="reset">Reset</button>
+<p class="fine">The driver’s note is recorded separately. We don’t know when the symptom began. This exercise makes no diagnosis.</p></section>
+<section class="more"><h2>What would you build next?</h2>
+<div class="path"><article><span class="eyebrow">Riverbank</span><h3>Connect the van</h3><p>Measure how fast Bluetooth and USB start recording. Compare the gaps while navigation and audio are running.</p></article>
+<article><span class="eyebrow">Nebi Co-Pilot</span><h3>Save the moment</h3><p>Keep a short history on the Pi so a voice marker can include the moments before the driver spoke.</p></article>
+<article><span class="eyebrow">The Lumber Outlet Group</span><h3>Build it together</h3><p>Bring an idea from the road or the shop. Which question would you want your van to answer?</p></article></div></section>
+<div class="links"><a class="btn" href="https://github.com/kettlerunner/nebi-garage/issues/1">Join the build on GitHub ↗</a><a href="https://github.com/kettlerunner/nebi-garage/blob/main/PLAN.md">Project plan</a><a href="https://github.com/kettlerunner/nebi-garage/blob/main/BUILD-WITH-ME.md">Workshop guide</a><a href="../index.html">Mechanic view</a></div>
+<p class="fine">This demo runs in your browser. Please keep real vehicle logs, personal details and location data off the public project.</p>
+</main>
+<script>
+{{data}}
+{{experiment}}
+</script></body></html>
