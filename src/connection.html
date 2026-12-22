@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#091d19">
+<title>What can the van tell us? | Nebi Garage</title>
+<meta name="description" content="Compare diagnostic paths for a 2021 Ram ProMaster 3500. Try simulated support replies and see what still needs a real scan.">
+<style>
+@font-face{font-family:Barlow;font-weight:500;src:url(data:font/woff2;base64,{{medium}})}
+@font-face{font-family:Barlow;font-weight:700;src:url(data:font/woff2;base64,{{bold}})}
+@font-face{font-family:Plex;src:url(data:font/woff2;base64,{{mono}})}
+{{garagecss}}
+{{connectioncss}}
+</style></head>
+<body><main>
+<header><a href="../index.html" class="brand"><i>N</i> NEBI <span>/</span> GARAGE</a>
+<span class="sub">Connection guide</span><small>No vehicle connected</small><a href="../memory/index.html" class="build">Van history ↗</a></header>
+<section class="hero">{{topo}}
+<div class="intro"><div class="eyebrow">2021 Ram ProMaster 3500 &nbsp; / &nbsp; 3.6 L</div>
+<h1>What can the<br>van <em>tell us?</em></h1>
+<p>Four tire sensors. Can we get four numbers?</p></div>
+<div class="van">{{van}}</div></section>
+<noscript>Enable JavaScript to compare example replies, or read the connection guide on GitHub.</noscript>
+<p class="tip"><strong>Before you buy</strong> Borrow a scanner for the engine. For tire history, ask to see four pressures on the van and on the Pi.</p>
+<div class="switch" role="group" aria-label="Compare simulated replies">
+<button aria-pressed="true">Before a scan</button>
+<button aria-pressed="false">Standard OBD example</button>
+<button aria-pressed="false">Gateway · warning only</button>
+<button aria-pressed="false">Gateway · PSI listed</button></div>
+<section class="story" aria-live="polite" aria-atomic="true">
+<div class="lead"><div class="eyebrow" id="badge"></div><h2 id="title"></h2><p id="desc"></p>
+<details id="evidence"><summary>Inspect the example reply</summary><pre id="reply"></pre><p id="extra"></p></details>
+</div>
+<div class="experiments"><div class="eyebrow">What could we test next?</div><div id="checks"></div><p id="hint"></p></div>
+</section>
+<div class="heading"><div><h2>Inside the connection</h2><p>Compare standard OBD parameters with the Advantech BB-LD3IC-S catalog.</p></div>
+<label>Show <select id="group"><option value="">All systems</option></select></label></div>
+<section class="inventory" aria-label="Signal comparison"><div class="line labels"><span>Reading</span><span>Mode 01</span><span>Gateway</span><span id="result">Evidence</span><span>What to check</span></div><div id="rows"></div></section>
+<p class="caption">IDs are hexadecimal. “None” means this guide has no mapped field for that path. A support reply gives a list of candidates. Only a timed measurement can show what we can record.</p>
+<section class="shop"><h2>Before buying an adapter</h2>
+<div><h3>Start with the engine</h3><p>Borrow a scanner or use a USB OBD interface. Ask for the engine controller’s supported fields. Check whether RPM, coolant, load and voltage actually update through a start.</p></div>
+<div><h3>Ask for four pressures</h3><p>Have a shop show all four wheel positions and PSI on this van. Then confirm the same readings reach the Pi. A phone app or shop scan alone proves only its own access.</p></div>
+<div><h3>Keep the sources straight</h3><p>Look for enhanced access to transmission temperature and engine oil pressure. Keep steering pressure tied to a separate test and oil changes tied to service records.</p></div>
+</section>
+<footer><a href="https://github.com/kettlerunner/nebi-garage/blob/main/CONNECTION.md">Sources &amp; offline decoder ↗</a><a href="../build/index.html">Timing workshop</a><a href="../memory/index.html">Simulated history</a><a href="../index.html">Mechanic view</a></footer>
+</main><script>{{signals}}</script><script>{{comparison}}</script></body></html>
